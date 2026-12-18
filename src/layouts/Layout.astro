@@ -13,44 +13,46 @@ const { title } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang="es" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta
       name="description"
-      content="I am a frontend web developer, this is my web portfolio where I show my information and projects. I am from Peru"
+      content="Portfolio web de Peter Mendoza Perez, desarrollador de aplicaciones web y móviles en Lima, Perú."
     />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
 
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Portfolio Web Frontend - Leonardo" />
+    <meta property="og:title" content={title} />
     <meta
       property="og:description"
-      content="I am a frontend web developer, this is my web portfolio where I show my information and projects. I am from Peru"
-    />
-    <meta
-      property="og:image"
-      content="https://raw.githubusercontent.com/withoutnicks/my-portfolio-web/refs/heads/main/public/preview.webp"
+      content="Portfolio web de Peter Mendoza Perez, desarrollador de aplicaciones web y móviles en Lima, Perú."
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Portfolio Web Frontend - Leonardo" />
+    <meta name="twitter:title" content={title} />
     <meta
       name="twitter:description"
-      content="This is my web portfolio where I show my information and projects"
-    />
-    <meta
-      name="twitter:image"
-      content="https://raw.githubusercontent.com/withoutnicks/my-portfolio-web/refs/heads/main/public/preview.webp"
+      content="Portfolio web de Peter Mendoza Perez, desarrollador de aplicaciones web y móviles."
     />
     <ClientRouter />
   </head>
-  <body class="overflow-x-hidden bg-black text-white">
-    <div class="mx-auto max-w-4xl">
+  <body class="relative min-h-screen overflow-x-hidden bg-[#060913] text-zinc-100">
+    <!-- Ambient background glow & subtle grid -->
+    <div class="pointer-events-none fixed inset-0 -z-20 overflow-hidden" aria-hidden="true">
+      <div class="bg-grid-pattern absolute inset-0 [mask-image:radial-gradient(ellipse_75%_55%_at_50%_0%,#000_60%,transparent_100%)]"></div>
+      <div class="absolute -top-40 left-1/2 h-[480px] w-[760px] -translate-x-1/2 rounded-full bg-sky-500/15 blur-[120px]"></div>
+      <div class="absolute top-[42%] -left-40 h-[380px] w-[380px] rounded-full bg-indigo-600/10 blur-[120px]"></div>
+      <div class="absolute bottom-0 -right-40 h-[400px] w-[400px] rounded-full bg-cyan-500/10 blur-[120px]"></div>
+    </div>
+
+    <div class="relative mx-auto max-w-4xl px-4 sm:px-6">
       <Header />
-      <slot />
+      <main>
+        <slot />
+      </main>
       <Footer />
     </div>
     <Toaster richColors client:idle />

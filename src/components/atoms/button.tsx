@@ -5,22 +5,27 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-zinc-950 disabled:pointer-events-none disabled:opacity-50 dark:focus-visible:ring-zinc-300",
+  "inline-flex items-center justify-center whitespace-nowrap rounded-lg text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/60 disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
-        default: "shadow bg-zinc-50 text-zinc-900 hover:bg-zinc-50/90",
-        destructive: "shadow-sm bg-red-900 text-zinc-50 hover:bg-red-900/90",
-        outline: "border shadow-sm border-zinc-800 bg-zinc-950 hover:bg-zinc-800 hover:text-zinc-50 text-white",
-        secondary: "shadow-sm bg-zinc-800 text-zinc-50 hover:bg-zinc-800/80",
-        ghost: "hover:bg-zinc-800 hover:text-zinc-50 text-white",
-        link: "underline-offset-4 hover:underline text-zinc-50",
-        primary: "bg-blue-600 text-white hover:bg-blue-700",
+        default:
+          "bg-white text-zinc-950 font-semibold shadow-sm hover:bg-zinc-200 hover:-translate-y-0.5",
+        destructive:
+          "shadow-sm bg-red-900 text-zinc-50 hover:bg-red-900/90",
+        outline:
+          "border border-white/15 bg-white/5 text-zinc-100 backdrop-blur-sm hover:border-sky-400/50 hover:bg-white/10 hover:-translate-y-0.5",
+        secondary:
+          "border border-white/10 bg-zinc-900/80 text-zinc-200 hover:border-white/25 hover:bg-zinc-800 hover:-translate-y-0.5",
+        ghost: "hover:bg-white/10 hover:text-white text-zinc-300",
+        link: "underline-offset-4 hover:underline text-sky-400",
+        primary:
+          "bg-gradient-to-r from-sky-500 to-blue-600 text-white font-semibold shadow-lg shadow-sky-500/20 hover:from-sky-400 hover:to-blue-500 hover:shadow-sky-500/35 hover:-translate-y-0.5",
       },
       size: {
-        default: "h-9 px-4 py-2",
-        sm: "h-8 rounded-md px-3 text-xs",
-        lg: "h-10 rounded-md px-8",
+        default: "h-10 px-5 py-2",
+        sm: "h-8 rounded-lg px-3.5 text-xs",
+        lg: "h-11 rounded-xl px-7 text-base",
         icon: "h-9 w-9",
       },
     },

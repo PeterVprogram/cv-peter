@@ -5,20 +5,34 @@ import "@fontsource/asimovian";
 import "@fontsource-variable/space-grotesk";
 ---
 
-<header class="z-10 flex h-[8vh] w-full items-center justify-between px-4 lg:px-0 py-4">
-  <h2 class="text-2xl font-asimovian font-extrabold">Peter.M</h2>
-  <aside class="flex items-center gap-2">
-    <IconLink
-      href="https://www.linkedin.com/in/peter-mendoza-perez-78b213373/"
-      description="Link to Linkedin"
-    >
-      <LinkedInLogoIcon />
-    </IconLink>
-    <IconLink
-      href="https://github.com/PeterVprogram"
-      description="Link to GitHub"
-    >
-      <GitHubLogoIcon />
-    </IconLink>
-  </aside>
+<header class="sticky top-4 z-50 my-4 w-full">
+  <div class="flex items-center justify-between rounded-full border border-white/10 bg-zinc-950/75 px-5 py-2.5 shadow-lg shadow-black/40 backdrop-blur-md">
+    <a href="#" class="group flex items-center gap-2 font-asimovian text-xl font-extrabold tracking-tight text-white">
+      <span class="inline-block size-2 rounded-full bg-sky-400 shadow-[0_0_10px_rgba(56,189,248,0.8)] transition-transform duration-300 group-hover:scale-125"></span>
+      <span>Peter<span class="text-sky-400">.M</span></span>
+    </a>
+
+    <nav class="hidden items-center gap-1 font-space text-sm text-zinc-400 md:flex" aria-label="Navegación principal">
+      <a href="#proyectos" class="rounded-full px-3 py-1.5 transition-colors hover:bg-white/5 hover:text-white">Proyectos</a>
+      <a href="#educacion" class="rounded-full px-3 py-1.5 transition-colors hover:bg-white/5 hover:text-white">Educación</a>
+      <a href="#habilidades" class="rounded-full px-3 py-1.5 transition-colors hover:bg-white/5 hover:text-white">Habilidades</a>
+      <a href="#sobre-mi" class="rounded-full px-3 py-1.5 transition-colors hover:bg-white/5 hover:text-white">Sobre mí</a>
+      <a href="#contacto" class="rounded-full px-3 py-1.5 transition-colors hover:bg-white/5 hover:text-white">Contacto</a>
+    </nav>
+
+    <aside class="flex items-center gap-2">
+      <IconLink
+        href="https://www.linkedin.com/in/peter-mendoza-perez-78b213373/"
+        description="LinkedIn de Peter Mendoza"
+      >
+        <LinkedInLogoIcon className="size-4" />
+      </IconLink>
+      <IconLink
+        href="https://github.com/PeterVprogram"
+        description="GitHub de Peter Mendoza"
+      >
+        <GitHubLogoIcon className="size-4" />
+      </IconLink>
+    </aside>
+  </div>
 </header>

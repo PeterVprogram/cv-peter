@@ -1,24 +1,50 @@
 ---
 import SubtitleSection from "@astro/SubtitleSection.astro";
-import { Badge } from "@atoms/badge";
+
+const languages = ["TypeScript", "JavaScript", "Java", "SQL", "CSS"];
+const frameworks = ["React", "React Native", "Astro", "Tailwind CSS", "Bootstrap"];
 ---
 
-<SubtitleSection title="Habilidades" />
+<SubtitleSection
+  id="habilidades"
+  title="Habilidades"
+  subtitle="Tecnologías y herramientas con las que construyo productos digitales."
+/>
 
-<section class="flex flex-col justify-center gap-2 p-2">
-  <div class="mx-auto">
-    <small>Lenguajes:</small>
-    <Badge variant="secondary">TypeScript</Badge>
-    <Badge variant="secondary">JavaScript</Badge>
-    <Badge variant="secondary">Java</Badge>
-    <Badge variant="secondary">SQL</Badge>
-    <Badge variant="secondary">CSS</Badge>
+<section class="grid grid-cols-1 gap-5 md:grid-cols-2">
+  <div class="rounded-2xl border border-white/10 bg-zinc-900/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-sky-400/40 hover:bg-zinc-900/70">
+    <div class="mb-4 flex items-center gap-2.5">
+      <span class="flex size-8 items-center justify-center rounded-lg border border-sky-400/20 bg-sky-500/10 font-mono text-sm font-bold text-sky-400">
+        {"</>"}
+      </span>
+      <h3 class="font-space text-lg font-bold text-white">Lenguajes</h3>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      {
+        languages.map((skill) => (
+          <span class="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1.5 font-space text-sm font-medium text-zinc-200 transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-400/50 hover:bg-sky-500/10 hover:text-sky-300">
+            {skill}
+          </span>
+        ))
+      }
+    </div>
   </div>
-  <div class="mx-auto">
-    <small>Framework's/Librerias:</small>
-    <Badge variant="secondary">React</Badge>
-    <Badge variant="secondary">React Native</Badge>
-    <Badge variant="secondary">Astro</Badge>
-    <Badge variant="secondary">BootsTrap</Badge>
+
+  <div class="rounded-2xl border border-white/10 bg-zinc-900/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-indigo-400/40 hover:bg-zinc-900/70">
+    <div class="mb-4 flex items-center gap-2.5">
+      <span class="flex size-8 items-center justify-center rounded-lg border border-indigo-400/20 bg-indigo-500/10 font-mono text-sm font-bold text-indigo-400">
+        {"{ }"}
+      </span>
+      <h3 class="font-space text-lg font-bold text-white">Frameworks y Librerías</h3>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      {
+        frameworks.map((skill) => (
+          <span class="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1.5 font-space text-sm font-medium text-zinc-200 transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-400/50 hover:bg-indigo-500/10 hover:text-indigo-300">
+            {skill}
+          </span>
+        ))
+      }
+    </div>
   </div>
 </section>

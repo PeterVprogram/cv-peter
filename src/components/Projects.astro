@@ -5,9 +5,13 @@ import { projects } from "@/data/projects";
 import { ProjectCard } from "./molecules/projectCard";
 ---
 
-<SubtitleSection title="Proyectos Destacados" />
+<SubtitleSection
+  id="proyectos"
+  title="Proyectos Destacados"
+  subtitle="Aplicaciones web y móviles que he diseñado y desarrollado recientemente."
+/>
 
-<section class="flex flex-col gap-8 p-2">
+<section class="flex flex-col gap-6">
   {
     projects.map((project) => (
       <ProjectCard

@@ -2,49 +2,66 @@
 import {
   EnvelopeClosedIcon,
   FileTextIcon,
-  CheckCircledIcon,
 } from "@radix-ui/react-icons";
-import { Button } from "@atoms/button";
 import "@fontsource-variable/space-grotesk";
 import LinkButton from "@astro/LinkButton.astro";
 ---
 
-<section class="grid h-[92vh] place-content-center place-items-center gap-4 text-center">
-  <div class="relative flex w-full justify-center items-center">
-    <img
-      src="Peter_Mendoza.webp"
-      alt="Peter"
-      class="size-44 md:size-56 rounded-full object-cover border-4 border-black transition duration-500 hover:scale-105"
-      loading="eager"
-    />
+<section class="animate-fade-in-up flex min-h-[82vh] flex-col items-center justify-center py-12 text-center">
+  <!-- Availability pill -->
+  <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-medium text-emerald-300 backdrop-blur-sm">
+    <span class="relative flex size-2">
+      <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+      <span class="relative inline-flex size-2 rounded-full bg-emerald-400"></span>
+    </span>
+    Disponible para nuevos proyectos
   </div>
-  <div class="flex flex-col">
-    <h1 class="text-4xl font-bold md:text-4xl group cursor-crosshair font-space">
+
+  <!-- Avatar with subtle gradient halo -->
+  <div class="relative mb-6 flex items-center justify-center">
+    <div class="absolute -inset-2 rounded-full bg-gradient-to-tr from-sky-500/40 via-blue-500/20 to-indigo-500/40 blur-xl opacity-80"></div>
+    <div class="relative rounded-full bg-gradient-to-tr from-sky-400/70 via-blue-500/40 to-indigo-400/70 p-[3px] shadow-2xl">
+      <img
+        src="Peter_Mendoza.webp"
+        alt="Peter Mendoza Perez"
+        class="size-40 md:size-48 rounded-full object-cover bg-zinc-950 transition duration-500 hover:scale-[1.03]"
+        loading="eager"
+      />
+    </div>
+  </div>
+
+  <!-- Intro typography -->
+  <div class="flex max-w-2xl flex-col items-center">
+    <h1 class="font-space text-4xl font-bold tracking-tight text-zinc-100 sm:text-5xl md:text-6xl">
       Hola, me llamo <br />
-      <span class="transition duration-300 ease-in-out group-hover:text-blue-600">
+      <span class="mt-1 inline-block bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-400 bg-clip-text text-transparent">
         Peter Mendoza Perez
       </span>
     </h1>
-    <p class="my-4 font-varela">
-      Desarrollador de aplicaciones web y móvil. Lima, Peru.
+
+    <p class="mt-4 max-w-xl font-varela text-base leading-relaxed text-zinc-400 sm:text-lg">
+      Desarrollador de aplicaciones <span class="text-zinc-200 font-medium">web y móviles</span> con React y React Native.
+      <span class="mt-1 block text-sm text-zinc-500">Lima, Perú</span>
     </p>
-    <section class="mx-auto flex flex-col gap-2 sm:flex-row">
-      <a
-        href="https://wa.me/51955332293"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center justify-center rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2"
+
+    <!-- Actions -->
+    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+      <LinkButton
+        link="https://wa.me/51955332293"
+        variant="primary"
+        text="Contactar"
+        position="left"
       >
-        <EnvelopeClosedIcon className="mr-2" /> Contactar
-      </a>
+        <EnvelopeClosedIcon className="size-4" />
+      </LinkButton>
       <LinkButton
         link="/CV_Peter_Mendoza.pdf"
-        variant={"primary"}
+        variant="outline"
         text="Ver CV"
         position="left"
       >
-        <FileTextIcon />
+        <FileTextIcon className="size-4" />
       </LinkButton>
-    </section>
+    </div>
   </div>
 </section>

@@ -3,30 +3,40 @@ import { Image } from "astro:assets";
 import SubtitleSection from "@astro/SubtitleSection.astro";
 ---
 
-<SubtitleSection title="Sobre mi" />
+<SubtitleSection
+  id="sobre-mi"
+  title="Sobre mí"
+  subtitle="Un poco sobre mi trayectoria y enfoque como desarrollador."
+/>
 
-<section class="flex flex-col items-center justify-center gap-8 p-2 sm:h-72 sm:flex-row">
-  <div class="flex max-w-[28rem] flex-col gap-2 text-pretty text-base font-varela">
-    <p>
-      Me llamo <strong>Peter Mendoza Perez</strong> y tengo{" "}
-      <strong>27 años</strong>. Soy{" "}
-      <strong>Programador Front-End React y React Native</strong>.
-    </p>
-    <p>
-      Estudié <strong>Ingeniería de Sistemas e Informatica</strong> en la{" "}
-      <strong>Universidad Tecnologica del Perú</strong>. 🎓
-    </p>
-    <p>
-      Actualmente, me especializo en <strong>desarrollo web y móvil</strong>,
-      construyendo aplicaciones intuitivas y de alto rendimiento. 🦭
-    </p>
+<section class="rounded-2xl border border-white/10 bg-zinc-900/50 p-6 backdrop-blur-sm sm:p-8">
+  <div class="flex flex-col-reverse items-center justify-between gap-8 md:flex-row">
+    <div class="flex max-w-lg flex-col gap-4 font-varela text-base leading-relaxed text-zinc-300">
+      <p>
+        Me llamo <strong class="font-semibold text-white">Peter Mendoza Perez</strong> y tengo{" "}
+        <strong class="font-semibold text-white">27 años</strong>. Soy{" "}
+        <strong class="font-semibold text-sky-300">Programador Front-End React y React Native</strong>.
+      </p>
+      <p>
+        Estudié <strong class="font-semibold text-white">Ingeniería de Sistemas e Informática</strong> en la{" "}
+        <strong class="font-semibold text-white">Universidad Tecnológica del Perú</strong>. 🎓
+      </p>
+      <p>
+        Actualmente, me especializo en <strong class="font-semibold text-sky-300">desarrollo web y móvil</strong>,
+        construyendo aplicaciones intuitivas, escalables y de alto rendimiento. 🦭
+      </p>
+    </div>
+
+    <div class="relative shrink-0">
+      <div class="absolute -inset-2 rounded-2xl bg-gradient-to-tr from-sky-500/30 via-blue-500/10 to-indigo-500/30 blur-lg opacity-75"></div>
+      <Image
+        width={300}
+        height={300}
+        src="/PNP.webp"
+        alt="Peter Mendoza Perez"
+        loading={"lazy"}
+        class="relative size-56 sm:size-64 rounded-2xl border border-white/15 object-cover shadow-2xl rotate-2 transition-all duration-300 hover:rotate-0 hover:scale-[1.02]"
+      />
+    </div>
   </div>
-  <Image
-    width={300}
-    height={300}
-    src="/PNP.webp"
-    alt="pnp"
-    loading={"lazy"}
-    class="size-64 rounded-2xl object-cover shadow-2xl rotate-3 hover:rotate-0 transition duration-300"
-  />
 </section>

@@ -15,7 +15,7 @@ const { href, description } = Astro.props;
   rel="noopener noreferrer"
   title={description}
   aria-label={description}
-  class={buttonVariants({ variant: "outline", size: "icon" })}
+  class={`${buttonVariants({ variant: "outline", size: "icon" })} rounded-full border-white/10 bg-white/5 text-zinc-300 hover:border-sky-400/50 hover:bg-sky-500/10 hover:text-sky-300`}
 >
   <slot />
 </a>

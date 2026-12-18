@@ -9,9 +9,11 @@ import Skills from "@components/Skills.astro";
 import Contact from "@/components/Contact.astro";
 ---
 
-<Layout title="Portfolio Desarrollador Web | Leonardo Palomino">
+<Layout title="Portfolio Desarrollador Web | Peter Mendoza Perez">
   <!-- Background -->
-  <Meteors number={30} client:load />
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+    <Meteors number={24} client:load />
+  </div>
   <!-- End background -->
 
   <Hero />
