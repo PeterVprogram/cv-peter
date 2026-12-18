@@ -5,10 +5,10 @@ import { AstroIcon, JSONIcon, TailwindCSSIcon, TypeScriptIcon, VisualStudioCodeI
 export const projects: Project[] = [
   {
     id: "la-casa-informatica",
-    name: "La casa Informática",
+    name: "Juegos Entretenidos",
     description:
-      'Creé la página web para la academia de programación "La Casa Informática". Este proyecto buscaba informar y atraer a nuevos estudiantes.',
-    bannerUrl: "/poster/web.svg",
+      'Cree diferentes juegos simples con el fin de entretener a los menores de la casa.',
+    bannerUrl: "/poster/juego.svg",
     stackTech: [<AstroIcon />, <TailwindCSSIcon />, <TypeScriptIcon />],
     ctas: [
       {
